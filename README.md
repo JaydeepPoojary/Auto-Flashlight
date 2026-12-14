@@ -68,11 +68,11 @@ debouncing, hysteresis and a cooldown to decide whether a prompt is really warra
 
 | Onboarding | Home | Settings |
 |:---:|:---:|:---:|
-| ![Onboarding](docs/screenshots/onboarding.jpg) | ![Home](docs/screenshots/home.jpg) | ![Settings](docs/screenshots/settings.jpg) |
+| ![Onboarding](screenshots/onboarding.jpg) | ![Home](screenshots/home.jpg) | ![Settings](screenshots/settings.jpg) |
 
 | Notification | Lock-screen prompt |
 |:---:|:---:|
-| ![Notification](docs/screenshots/notification.jpg) | ![Lock screen](docs/screenshots/lockscreen.jpg) |
+| ![Notification](screenshots/notification.jpg) | ![Lock screen](screenshots/lockscreen.jpg) |
 
 🎥 **Demo video:** Not currently published.
 
